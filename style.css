@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+div{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(38, 37, 37);
+}
+
+h1{
+    font-size: 88px;
+    color: rgb(124, 124, 182);
+}
+button{
+    padding: 15px;
+    border: none;
+    background-color: rgb(75, 75, 130);
+    border-radius: 10px;
+}
